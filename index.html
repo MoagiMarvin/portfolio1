@@ -3,82 +3,75 @@
 
 <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio - Home</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-    <!-- ======= NAVIGATION ======= -->
-    <center>
-        <br />
-        <img src="logo4.png" alt="Marvin Moagi Logo" width="65" height="65" />
-        <h2>Marvin Moagi's Portfolio</h2>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About Me</a> |
-        <a href="contact.html">Contact Us</a>
-    </center>
+    <header class="site-header">
+        <div class="brand">
+            <img src="logo4.png" alt="Marvin Moagi Logo" />
+            <div>
+                <p class="eyebrow">Portfolio</p>
+                <h1>Marvin Moagi</h1>
+            </div>
+        </div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+            <span></span>
+        </label>
+        <nav class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
     <hr />
 
-    <!-- ======= HOME SECTION ======= -->
-    <div id="home">
+    <main class="page-content">
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">Featured Video</p>
+                <h2>Welcome to my portfolio</h2>
+                <p>Explore my work, skills, and contact details. I build engaging digital experiences with clean design and practical structure.</p>
+            </div>
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/kffacxfA7G4?list=RDkffacxfA7G4" title="Justin Bieber - Baby ft. Ludacris" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </section>
 
-        <center>
-            <h3>Featured Video</h3>
-
-            <!-- YouTube Embed -->
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/kffacxfA7G4?list=RDkffacxfA7G4"
-                title="Justin Bieber - Baby ft. Ludacris" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </center>
-
-        <hr />
-
-        <!-- Biography and Image Side-by-Side (Using HTML align="right" without tables or CSS) -->
-        <h3>Personal Biography</h3>
-
-        <img src="Marvin.jpg" align="right" width="150" height="150" alt="Marvin Moagi" border="1" />
-
-        <p>
-            <b>My name is Marvin Moagi.</b> I am originally from Ga-Matlala Madietane. I have a deep love for
-            technology, enjoy gaming, love designing new things, and am a football player.
-        </p>
-        <p>
-            I thrive on projects that challenge my abilities and push me to develop new skills. I also believe that
-            collaborating and sharing ideas with fellow developers is a great way to spark innovation and keep the mind
-            sharp.
-        </p>
-
-        <p>
-            I am passionate about technology, programming, and learning how things work.
-            I built this portfolio to showcase my work and share my contact details with potential collaborators.
-        </p>
-
-        <!-- Clean the float so the hr doesn't wrap around the image -->
-        <br clear="all" />
-
-    </div>
+        <section class="card bio-section">
+            <div class="card-content">
+                <h2>Personal Biography</h2>
+                <p><strong>My name is Marvin Moagi.</strong> I am originally from Ga-Matlala Madietane. I have a deep love for technology, enjoy gaming, love designing new things, and am a football player.</p>
+                <p>I thrive on projects that challenge my abilities and push me to develop new skills. I also believe that collaborating and sharing ideas with fellow developers is a great way to spark innovation and keep the mind sharp.</p>
+                <p>I am passionate about technology, programming, and learning how things work. I built this portfolio to showcase my work and share my contact details with potential collaborators.</p>
+            </div>
+            <div class="card-media">
+                <img src="Marvin.jpg" alt="Marvin Moagi" />
+            </div>
+        </section>
+    </main>
 
     <hr />
 
-    <!-- ======= FOOTER ======= -->
-    <center>
-        <p>
-            <b>Address:</b> Polokwane, Limpopo, South Africa &nbsp;|&nbsp;
-            <b>Phone:</b> +27 63 732 6719
-        </p>
-
-        <p>
-            <a href="#" target="_blank">Twitter</a> &bull;
-            <a href="#" target="_blank">Facebook</a> &bull;
-            <a href="#" target="_blank">Instagram</a>
-        </p>
-
-        <p>
-            <small>&copy; 2026 Marvin Moagi. All rights reserved.</small>
-        </p>
-    </center>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <p><strong>Location:</strong> Polokwane, Limpopo, South Africa</p>
+                <p><strong>Phone:</strong> +27 63 732 6719</p>
+            </div>
+            <div class="footer-links">
+                <a href="#" target="_blank">Twitter</a>
+                <a href="#" target="_blank">Facebook</a>
+                <a href="#" target="_blank">Instagram</a>
+            </div>
+        </div>
+        <p><small>&copy; 2026 Marvin Moagi. All rights reserved.</small></p>
+    </footer>
 
 </body>
 
